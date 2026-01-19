@@ -29,6 +29,9 @@ body {
     border: none;
     border-radius: 10px;
 }
+.responsive-iframe.t1 {
+    margin-top: -100px; /* يرفع t1 فوق all بـ 20px */
+}
 
 /* الفوتر */
 .footer {
